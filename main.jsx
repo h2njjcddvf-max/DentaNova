@@ -101,7 +101,7 @@ const quiz = [
 ];
 
 const initial = () => {
- try { return JSON.parse(localStorage.getItem("zy-progress") || '{"done":[],"saved":[],"quizBest":0}"); }
+try { return JSON.parse(localStorage.getItem("zy-progress") || '{"done":[],"saved":[],"quizBest":0}'); }
  catch { return {done:[],saved:[],quizBest:0}; }
 };
 
